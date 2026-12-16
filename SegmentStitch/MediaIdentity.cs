@@ -145,8 +145,8 @@ internal sealed record MediaIdentity(
             && parts[0].StartsWith("tt", StringComparison.Ordinal)
             && int.TryParse(parts[1], NumberStyles.Integer, CultureInfo.InvariantCulture, out var season)
             && int.TryParse(parts[2], NumberStyles.Integer, CultureInfo.InvariantCulture, out var episode)
-            ? (season, episode)
-            : null;
+                ? (season, episode)
+                : null;
     }
 
     private static string? GetString(BaseItem? item, string provider)
